@@ -1,0 +1,149 @@
+body{
+    background-color: #0D0D0D;
+    height: 100%;
+    margin: 0;
+}
+.mycard{
+    overflow: hidden;
+}
+.container #rowData .mycard img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+    display: block;
+}
+.card-cover{
+background-color: rgba(255, 255, 255,0.5);
+transform: translateY(100%);
+
+transition: 0.5s;
+}
+.mycard:hover .card-cover{
+    transform: translateX(0);
+   
+}
+.search-section input{
+color: white;
+border: 2px solid white;
+padding: 4px;
+background-color: transparent;
+
+}
+.search-section input::placeholder{
+    color: white;
+}
+.search-section input:focus{
+    box-shadow: 0 0 7px 1px #86B7FE
+}
+#areaData i{
+    font-size: 60px;
+}
+#ingredientsData i{
+    font-size: 60px;
+} 
+
+  
+
+.sidebar-wrapper {
+    display: flex;
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    z-index: 999;
+    gap: 0; 
+    margin: 0;
+  }
+  
+
+  .sidebar-black {
+    width: 250px;
+    background: #000;
+    color: #fff;
+    padding: 20px;
+    transform: translateX(-250px); 
+    transition: transform 0.4s ease;
+  }
+  
+  .sidebar-black ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .sidebar-black li {
+    margin: 20px 0;
+    cursor: pointer;
+  }
+  
+ 
+  .sidebar-white {
+    width: 80px;
+    background: #fff;
+    transform: translateX(-250px);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px 0;
+    margin: 0;
+    transition: transform 0.4s ease;
+  }
+  
+  .sidebar-white .logo {
+    margin-bottom: auto ;
+  
+  }
+  .sidebar-white .logo img{
+    width: 50px;
+    height: 50px;
+  }
+  
+  #toggleBtn {
+    font-size: 28px;
+    cursor: pointer;
+    margin: auto 0;
+  }
+  
+
+  .sidebar-wrapper.open .sidebar-black {
+    transform: translateX(0); 
+  }
+  
+  .sidebar-wrapper.open .sidebar-white {
+    transform: translateX(0); 
+  }
+  
+ 
+  .content {
+    margin-left: 80px; 
+    padding: 20px;
+    transition: margin-left 0.4s ease;
+  }
+  
+  .sidebar-wrapper.open ~ .content {
+    margin-left: 280px; 
+  }
+  .links a{
+    text-decoration: none;
+    color: #000;
+  }
+  .nav-footer a{
+    text-decoration: none;
+    color: white;
+  }
+   form button{
+min-width: 150px;
+  }
+  .contact{
+height: 100vh;
+  }
+.mealDetals button a{
+text-decoration: none;
+color: white;
+}
+.mealDetals ul{
+    list-style: none;
+}
+#loader .spinner i{
+font-size: 80px;
+}

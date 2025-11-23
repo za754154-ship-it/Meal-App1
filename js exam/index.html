@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+    <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Document</title>
+</head>
+<body>
+<header>
+  <div class="sidebar-wrapper " id="sidebarWrapper">
+    <div class="sidebar-black me-0 d-flex flex-column justify-content-between">
+      <div>
+      <ul>
+        <li> <button class="btn  text-white " id="searchBtn">search</button></li>
+        <li><button class="btn text-white" id="categoriesBtn">categories</button></li>
+        <li><button class="btn text-white" id="areaBtn">area</button></li>
+        <li><button class="btn  text-white" id="ingredientsBtn">Ingredients</button></li>
+        <li><button class="btn  text-white" id="contactBtn">Contact Us</button></li>
+      </ul>
+    </div>
+      <div class="nav-footer ">
+        <div class="icons d-flex">
+          <a href="#"><i class="fa-solid fa-globe d-block ms-2"></i></a> 
+          <a href="#"><i class="fa-brands fa-twitter ms-2 "></i></a> 
+          <a href="#"><i class="fa-brands fa-facebook ms-2 "></i></a>
+        </div>
+<p>Copyright Â© 2019 All Rights Reserved.</p>
+      </div>
+    </div>
+    <div class="sidebar-white ms-0 ">
+      <div class="logo"><img src="imgs/imgi_1_logo.png" alt=""></div>
+      <div id="toggleBtn">
+        <i class="fa-solid fa-bars"></i>
+      </div>
+      <div class="links">
+        <a href="#"><i class="fa-solid fa-globe d-block"></i></a> 
+       <a href="#"><i class="fa-solid fa-share-nodes"></i></a> 
+      </div>
+    </div>
+  </div>
+
+
+  
+  
+</header> 
+<div class="contact d-flex justify-content-center align-items-center d-none" id="contactData">
+  <form id="myForm" class="text-center">
+    <div class="row gy-3 justify-content-center">
+      <div class="col-md-6">
+        <input type="text" placeholder="Enter your Name" id="name" class="form-control rounded-2">
+        <div class="text-danger d-none" id="nameError">Name must be at least 3 letters.</div>
+      </div>
+      <div class="col-md-6">
+        <input type="text" placeholder="Enter your Email" id="email" class="form-control rounded-2">
+        <div class="text-danger d-none" id="emailError">Enter a valid email address.</div>
+      </div>
+      <div class="col-md-6">
+        <input type="password" placeholder="Enter your Password" id="password" class="form-control rounded-2">
+        <div class="text-danger d-none" id="passwordError">Password must be at least 6 chars and include a number.</div>
+      </div>
+      <div class="col-md-6">
+        <input type="text" placeholder="Enter your Age" id="age" class="form-control rounded-2">
+        <div class="text-danger d-none" id="ageError">Age must be between 1 and 99.</div>
+      </div>
+      <div class="col-md-6">
+        <input type="text" placeholder="Enter your Phone" id="phone" class="form-control rounded-2">
+        <div class="text-danger d-none" id="phoneError">Phone must be 11 digits starting with 01.</div>
+      </div>
+      <div class="col-md-6">
+        <input type="password" placeholder="Repassword" id="repassword" class="form-control rounded-2">
+        <div class="text-danger d-none" id="repasswordError">Passwords do not match.</div>
+      </div>
+    </div>
+    <div class="d-flex flex-column justify-content-center align-items-center mt-3">
+      <button type="submit" class="btn btn-danger mt-3" id="submitBtn" disabled>
+        Submit
+      </button>
+    </div>
+  </form>
+</div>
+<div class="container">
+    <div class="row" id="rowData">
+        <!-- <div class="p-2 col-md-3" > 
+            <div class=" position-relative rounded-3 mycard p-0">
+            <img src="imgs/Screenshot 2025-10-27 160914.png" class="card-img-top " alt="...">
+              <div class="card-cover position-absolute top-0 start-0 end-0 bottom-0  d-flex align-items-center px-3 rounded-3 z-3">
+            <h2 class="">meal title</h2>
+           </div>
+          </div>
+        </div> -->
+
+       </div>
+    <div class="search-section d-none container d-flex justify-content-between p-3" id="searchSection">
+        <input type="text" placeholder="search by name" class=" mt-1 col-md-4 rounded-2" id="searchByName">
+        <input type="text" placeholder="search by first litter" maxlength="1" class=" mt-1 col-md-4 rounded-2" id="searchByLetter"> 
+      </div>
+      <div class="row" id="searchData">
+        <!-- <div class="p-2 col-md-3"> 
+            <div class=" position-relative rounded-3 mycard p-0">
+            <img src="imgs/Screenshot 2025-10-27 160914.png" class="card-img-top " alt="...">
+              <div class="card-cover position-absolute top-0 start-0 end-0 bottom-0  d-flex align-items-center px-3 rounded-3 z-3">
+            <h2 class="">meal title</h2>
+           </div>
+          </div>
+        </div>
+          -->
+       </div>
+
+       <div class="row" id="categoriesData">
+           <!-- <div class="p-2 col-md-3"> 
+            <div class=" position-relative rounded-3 mycard p-0">
+            <img src="imgs/Screenshot 2025-10-27 160914.png" class="card-img-top " alt="...">
+              <div class="card-cover position-absolute top-0 start-0 end-0 bottom-0  d-flex align-items-center px-3 rounded-3 z-3">
+            <h2 class="">categories title</h2>
+            <p>Lorem ipsum dolor sit amet.</p>
+           </div>
+          </div>
+        </div>  -->
+        
+       </div>
+
+       <div class="row py-3" id="areaData">
+         <!-- <div class="col-md-3 text-white text-center mycard p-2">
+            <i class="fa-solid fa-house-laptop"></i>
+            <h2>Lorem ipsum dolor </h2>
+
+        </div>  -->
+       </div>
+       <div class="row py-3" id="ingredientsData">
+         <!-- <div class="col-md-3 text-white text-center mycard p-2">
+            <i class="fa-solid fa-drumstick-bite"></i>
+            <h2>Lorem ipsum dolor </h2>
+
+        </div>  -->
+       </div>
+       <div class="mealDetals container">
+        <div class="row py-5 g-4 text-white d-none" id="detalsData">
+      <!-- <div class="col-md-4">
+        <img src="imgs/imgi_1_logo.png" alt="" class="w-100 rounded-3">
+        <h2>Lorem, ipsum dolor.</h2>
+      </div>
+      <div class="col-md-8">
+        <h2>Lorem, ipsum dolor.</h2>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Veritatis, maiores!</p>
+        <h3>area:... </h3>
+        <h3>Category : :... </h3>
+        <h3>Recipes:... </h3>
+        <ul class="d-flex">
+          <li class="ms-3 bg-warning rounded-3">Lorem, ipsum dolor.</li>
+          <li class="ms-3 bg-warning rounded-3">Lorem, ipsum dolor.</li>
+          <li class="ms-3 bg-warning rounded-3">Lorem, ipsum dolor.</li>
+          <li class="ms-3 bg-warning rounded-3">Lorem, ipsum dolor.</li>
+          </ul>    
+          <h3>tags:</h3>
+          <button class="btn btn-success"><a href="#">###</a></button>
+          <button class="btn btn-danger"><a href="#">###</a></button>
+      </div> -->
+      
+        </div>
+      
+      </div>
+</div>
+
+<div id="loader" class="d-flex justify-content-center align-items-center">
+  <div class="spinner"><i class="fa-solid fa-spinner text-white fa-spin d-none" id="spinner"></i></div>
+</div>
+
+    <script src="node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="index.js"></script>  
+</body>
+</html>
